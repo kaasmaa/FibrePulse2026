@@ -1,0 +1,22 @@
+{
+  "name": "FiberPulse — FTTH/GPON Predictive Maintenance",
+  "short_name": "FiberPulse",
+  "description": "Predictive fault analysis for FTTH/GPON networks",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4faff",
+  "theme_color": "#00acc1",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Run simulation", "short_name": "Simulation", "url": "./index.html?action=run" },
+    { "name": "PDF report", "short_name": "PDF", "url": "./index.html?action=pdf" }
+  ]
+}
