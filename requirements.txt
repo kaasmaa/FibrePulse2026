@@ -1,0 +1,17 @@
+# FiberPulse — dependencies (unpinned: works on recent Python versions)
+# Install:  pip install -r requirements.txt
+
+# ML experiments (baselines.py / train_lstm.py)
+numpy
+pandas
+scikit-learn
+tensorflow        # only needed for train_lstm.py
+shap              # optional: train_lstm.py --shap
+joblib
+
+# Optional API prototype (backend/)
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+psycopg[binary]
